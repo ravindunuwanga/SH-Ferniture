@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SH Furniture | Premium Furniture Sri Lanka</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Noto+Sans+Sinhala:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader-wrap">
+      <div class="loader-logo">SH</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <p>Furniture</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <span class="logo-sh">SH</span>
+        <span class="logo-text">Furniture</span>
+      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="tel:0710885233" class="nav-phone"><i class="fas fa-phone"></i> 071 088 5233</a>
+        <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-shape s1"></div>
+      <div class="hero-shape s2"></div>
+      <div class="hero-shape s3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+        <div class="hero-badge">
+          <i class="fas fa-star"></i> Sri Lanka's Premium Furniture Store
+        </div>
+        <h1 class="hero-title">
+          <span class="sinhala-text">ඔබේ නිවසට</span><br/>
+          <span class="highlight">Perfect</span> Furniture<br/>
+          <span class="sinhala-text">අඩු මිලට</span>
+        </h1>
+        <p class="hero-desc">
+          Warehouse direct pricing · Island-wide delivery · Cash on delivery<br/>
+          <span class="sinhala-text">ගෙදරටම delivery · Cash on delivery · Order කරන්න දැන්ම</span>
+        </p>
+        <div class="hero-btns">
+          <a href="#products" class="btn-primary"><i class="fas fa-couch"></i> View Products</a>
+          <a href="https://wa.me/94781258146" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> WhatsApp Now</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-num">500+</span><span class="stat-label">Products</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">1000+</span><span class="stat-label">Happy Customers</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Island-wide Delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" data-aos="fade-left" data-aos-duration="1000">
+        <div class="hero-card-main">
+          <img src="images/hero-furniture.jpg" alt="SH Furniture" class="hero-main-img"/>
+          <div class="floating-tag t1"><i class="fas fa-truck"></i> Free Delivery</div>
+          <div class="floating-tag t2"><i class="fas fa-tag"></i> Best Price</div>
+          <div class="floating-tag t3"><i class="fas fa-shield-alt"></i> Quality Assured</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- Features Bar -->
+  <section class="features-bar">
+    <div class="features-container">
+      <div class="feature-item" data-aos="fade-up" data-aos-delay="0">
+        <i class="fas fa-truck-fast"></i>
+        <div><strong>Island-wide Delivery</strong><span class="sinhala-text">දිවයින පුරා ගෙදරටම</span></div>
+      </div>
+      <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+        <i class="fas fa-money-bill-wave"></i>
+        <div><strong>Cash on Delivery</strong><span class="sinhala-text">ලැබුණාට පස්සේ ගෙවන්න</span></div>
+      </div>
+      <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+        <i class="fas fa-warehouse"></i>
+        <div><strong>Warehouse Direct</strong><span class="sinhala-text">Factory price</span></div>
+      </div>
+      <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+        <i class="fas fa-headset"></i>
+        <div><strong>24/7 Support</strong><span class="sinhala-text">සෑම විටම ඔබ සමඟ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="products-section" id="products">
+    <div class="products-inner">
+
+      <!-- Category Filter Tabs -->
+      <div class="cat-filter-bar" data-aos="fade-up">
+        <div class="cat-filters" id="catFilters">
+          <button class="cf-btn active" data-cat="all">සියල්ල / All</button>
+          <button class="cf-btn" data-cat="almari">අල්මාරි</button>
+          <button class="cf-btn" data-cat="adan">ඇදන්</button>
+          <button class="cf-btn" data-cat="dressing">Dressing</button>
+          <button class="cf-btn" data-cat="mesa">මේස</button>
+          <button class="cf-btn" data-cat="sofa">Sofa</button>
+          <button class="cf-btn" data-cat="mattress">Mattress</button>
+          <button class="cf-btn" data-cat="chair">Chair</button>
+          <button class="cf-btn" data-cat="baby">Baby Cupboard</button>
+          <button class="cf-btn" data-cat="tv">TV</button>
+          <button class="cf-btn" data-cat="tvstand">TV Stand</button>
+          <button class="cf-btn" data-cat="washing">Washing Machine</button>
+          <button class="cf-btn" data-cat="drawer">Drawer Cupboard</button>
+          <button class="cf-btn" data-cat="fan">Stand Fan</button>
+        </div>
+      </div>
+
+      <!-- Deals Title -->
+      <div class="deals-title-row" data-aos="fade-up">
+        <div class="deals-title-badge">🔥 මේ සතියේ Deals</div>
+        <span class="deals-count" id="dealsCount">24ක්</span>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid" id="productsGrid">
+
+        <!-- ALMARI -->
+        <div class="prod-card" data-cat="almari" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/almari1.jpg" alt="Piyan 2 Almari" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">පියන් 2 අල්මාරිය</h3>
+            <p>2 Door Wardrobe</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 24,000</span>
+              <div class="sale-price">LKR 21,500</div>
+              <div class="savings">LKR 2,500ක් අඩුයි · 10% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20පියන්%202%20අල්මාරිය%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="almari" data-aos="fade-up" data-aos-delay="60">
+          <div class="prod-img-wrap">
+            <img src="images/almari2.jpg" alt="Glass 2door cupboard" loading="lazy"/>
+            <div class="prod-badge new">NEW ✨</div>
+          </div>
+          <div class="prod-info">
+            <h3>Glass 2Door Cupboard</h3>
+            <p>2door with glass</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 32,000</span>
+              <div class="sale-price">LKR 26,000</div>
+              <div class="savings">LKR 6,000ක් අඩුයි · 19% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Glass%202Door%20Cupboard%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="almari" data-aos="fade-up" data-aos-delay="120">
+          <div class="prod-img-wrap">
+            <img src="images/almari1.jpg" alt="White Dora 3" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>White Dora 3</h3>
+            <p>3 Door White Wardrobe</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 29,500</span>
+              <div class="sale-price">LKR 28,000</div>
+              <div class="savings">LKR 1,500ක් අඩුයි · 5% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20White%20Dora%203%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="almari" data-aos="fade-up" data-aos-delay="180">
+          <div class="prod-img-wrap">
+            <img src="images/almari2.jpg" alt="Piyan 4 Almari" loading="lazy"/>
+            <div class="prod-badge best">BEST ⭐</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">පියන් 4 අල්මාරිය</h3>
+            <p>4 Door Cupboard</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 66,000</span>
+              <div class="sale-price">LKR 59,000</div>
+              <div class="savings">LKR 7,000ක් අඩුයි · 11% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20පියන්%204%20අල්මාරිය%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- ADAN (Beds) -->
+        <div class="prod-card" data-cat="adan" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/bed1.jpg" alt="King Size Bed" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">King Size ඇද</h3>
+            <p>King Size Bed Frame</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 38,000</span>
+              <div class="sale-price">LKR 32,500</div>
+              <div class="savings">LKR 5,500ක් අඩුයි · 14% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20King%20Size%20ඇද%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="adan" data-aos="fade-up" data-aos-delay="60">
+          <div class="prod-img-wrap">
+            <img src="images/bed2.jpg" alt="Double Bed" loading="lazy"/>
+            <div class="prod-badge new">NEW ✨</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">Double ඇද</h3>
+            <p>Double Bed with Headboard</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 28,000</span>
+              <div class="sale-price">LKR 23,500</div>
+              <div class="savings">LKR 4,500ක් අඩුයි · 16% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Double%20ඇද%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- SOFA -->
+        <div class="prod-card" data-cat="sofa" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/sofa1.jpg" alt="3 Seater Sofa" loading="lazy"/>
+            <div class="prod-badge best">BEST ⭐</div>
+          </div>
+          <div class="prod-info">
+            <h3>3-Seater Sofa Set</h3>
+            <p>Modern Design Sofa</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 85,000</span>
+              <div class="sale-price">LKR 59,900</div>
+              <div class="savings">LKR 25,100ක් අඩුයි · 30% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%203-Seater%20Sofa%20Set%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="sofa" data-aos="fade-up" data-aos-delay="60">
+          <div class="prod-img-wrap">
+            <img src="images/sofa1.jpg" alt="L Shape Sofa" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>L-Shape Sofa</h3>
+            <p>Corner Sofa Set</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 110,000</span>
+              <div class="sale-price">LKR 89,500</div>
+              <div class="savings">LKR 20,500ක් අඩුයි · 19% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20L-Shape%20Sofa%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- CHAIR -->
+        <div class="prod-card" data-cat="chair" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/chair1.jpg" alt="Office Chair" loading="lazy"/>
+            <div class="prod-badge new">NEW ✨</div>
+          </div>
+          <div class="prod-info">
+            <h3>Office Chair</h3>
+            <p>Ergonomic Design</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 12,500</span>
+              <div class="sale-price">LKR 9,900</div>
+              <div class="savings">LKR 2,600ක් අඩුයි · 21% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Office%20Chair%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="chair" data-aos="fade-up" data-aos-delay="60">
+          <div class="prod-img-wrap">
+            <img src="images/chair1.jpg" alt="Dining Chair" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>Dining Chair Set (6)</h3>
+            <p>6 Chairs Set</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 22,000</span>
+              <div class="sale-price">LKR 17,500</div>
+              <div class="savings">LKR 4,500ක් අඩුයි · 20% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Dining%20Chair%20Set%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- MESA (Tables) -->
+        <div class="prod-card" data-cat="mesa" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/table1.jpg" alt="Dining Table" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">කෑම මේසය</h3>
+            <p>Dining Table (6 Seats)</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 35,000</span>
+              <div class="sale-price">LKR 27,500</div>
+              <div class="savings">LKR 7,500ක් අඩුයි · 21% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Dining%20Table%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="mesa" data-aos="fade-up" data-aos-delay="60">
+          <div class="prod-img-wrap">
+            <img src="images/table1.jpg" alt="Study Table" loading="lazy"/>
+            <div class="prod-badge new">NEW ✨</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">Study Table</h3>
+            <p>Computer / Study Desk</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 14,500</span>
+              <div class="sale-price">LKR 11,900</div>
+              <div class="savings">LKR 2,600ක් අඩුයි · 18% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Study%20Table%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- MATTRESS -->
+        <div class="prod-card" data-cat="mattress" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/mattress1.jpg" alt="Spring Mattress" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>Spring Mattress</h3>
+            <p>King Size · 10 inch</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 28,000</span>
+              <div class="sale-price">LKR 22,500</div>
+              <div class="savings">LKR 5,500ක් අඩුයි · 20% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Spring%20Mattress%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <div class="prod-card" data-cat="mattress" data-aos="fade-up" data-aos-delay="60">
+          <div class="prod-img-wrap">
+            <img src="images/mattress1.jpg" alt="Foam Mattress" loading="lazy"/>
+            <div class="prod-badge best">BEST ⭐</div>
+          </div>
+          <div class="prod-info">
+            <h3>Foam Mattress</h3>
+            <p>Double Size · 8 inch</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 18,000</span>
+              <div class="sale-price">LKR 14,500</div>
+              <div class="savings">LKR 3,500ක් අඩුයි · 19% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Foam%20Mattress%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- DRESSING TABLE -->
+        <div class="prod-card" data-cat="dressing" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/dressing1.jpg" alt="Dressing Table" loading="lazy"/>
+            <div class="prod-badge new">NEW ✨</div>
+          </div>
+          <div class="prod-info">
+            <h3 class="sinhala-text">Dressing Table</h3>
+            <p>Mirror Dressing Table</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 22,000</span>
+              <div class="sale-price">LKR 17,500</div>
+              <div class="savings">LKR 4,500ක් අඩුයි · 20% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Dressing%20Table%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- TV STAND -->
+        <div class="prod-card" data-cat="tvstand" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/tvstand1.jpg" alt="TV Stand" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>TV Stand</h3>
+            <p>Entertainment Unit · 55"</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 16,500</span>
+              <div class="sale-price">LKR 13,000</div>
+              <div class="savings">LKR 3,500ක් අඩුයි · 21% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20TV%20Stand%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- TV -->
+        <div class="prod-card" data-cat="tv" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/tvstand1.jpg" alt="Smart TV" loading="lazy"/>
+            <div class="prod-badge best">BEST ⭐</div>
+          </div>
+          <div class="prod-info">
+            <h3>Smart TV 43"</h3>
+            <p>Android Smart Television</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 75,000</span>
+              <div class="sale-price">LKR 62,500</div>
+              <div class="savings">LKR 12,500ක් අඩුයි · 17% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Smart%20TV%2043%22%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- WASHING MACHINE -->
+        <div class="prod-card" data-cat="washing" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/almari1.jpg" alt="Washing Machine" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>Washing Machine</h3>
+            <p>7KG Fully Automatic</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 65,000</span>
+              <div class="sale-price">LKR 54,900</div>
+              <div class="savings">LKR 10,100ක් අඩුයි · 16% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Washing%20Machine%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- DRAWER CUPBOARD -->
+        <div class="prod-card" data-cat="drawer" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/almari2.jpg" alt="Drawer Cupboard" loading="lazy"/>
+            <div class="prod-badge new">NEW ✨</div>
+          </div>
+          <div class="prod-info">
+            <h3>Drawer Cupboard</h3>
+            <p>5 Drawer Storage Unit</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 18,500</span>
+              <div class="sale-price">LKR 14,900</div>
+              <div class="savings">LKR 3,600ක් අඩුයි · 19% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Drawer%20Cupboard%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- BABY CUPBOARD -->
+        <div class="prod-card" data-cat="baby" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/almari1.jpg" alt="Baby Cupboard" loading="lazy"/>
+            <div class="prod-badge hot">HOT 🔥</div>
+          </div>
+          <div class="prod-info">
+            <h3>Baby Cupboard</h3>
+            <p class="sinhala-text">ළමා ඇඳුම් අල්මාරිය</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 14,000</span>
+              <div class="sale-price">LKR 11,500</div>
+              <div class="savings">LKR 2,500ක් අඩුයි · 18% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Baby%20Cupboard%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+        <!-- STAND FAN -->
+        <div class="prod-card" data-cat="fan" data-aos="fade-up" data-aos-delay="0">
+          <div class="prod-img-wrap">
+            <img src="images/chair1.jpg" alt="Stand Fan" loading="lazy"/>
+            <div class="prod-badge best">BEST ⭐</div>
+          </div>
+          <div class="prod-info">
+            <h3>Stand Fan</h3>
+            <p>16" 5-Speed Stand Fan</p>
+            <div class="prod-price-box">
+              <span class="normal-price">Normal: LKR 6,500</span>
+              <div class="sale-price">LKR 4,990</div>
+              <div class="savings">LKR 1,510ක් අඩුයි · 23% OFF</div>
+            </div>
+            <a href="https://wa.me/94781258146?text=Hi%20SH%20Furniture!%20Stand%20Fan%20ගැන%20දැනගන්න%20ඕනෙ." target="_blank" class="order-btn">
+              <i class="fab fa-whatsapp"></i> Deal එක බලන්න
+            </a>
+          </div>
+        </div>
+
+      </div><!-- /products-grid -->
+
+      <!-- No results -->
+      <div class="no-results" id="noResults" style="display:none">
+        <i class="fas fa-search"></i>
+        <p>Products ලැබුණේ නෑ. WhatsApp කරන්න!</p>
+        <a href="https://wa.me/94781258146" target="_blank" class="btn-whatsapp"><i class="fab fa-whatsapp"></i> Ask Us</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Why SH Furniture -->
+  <section class="features" id="features">
+    <div class="features-inner">
+      <div class="features-text" data-aos="fade-right">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>ඇයි SH Furniture<br/><span class="highlight">Choose</span> කරන්නේ?</h2>
+        <ul class="features-list">
+          <li data-aos="fade-right" data-aos-delay="100">
+            <div class="feat-icon"><i class="fas fa-check-circle"></i></div>
+            <div><strong>Lowest Price Guarantee</strong><p class="sinhala-text">වෙනත් තැනකින් අඩු price දෙකින් කිවොත් අපි match කරනවා</p></div>
+          </li>
+          <li data-aos="fade-right" data-aos-delay="200">
+            <div class="feat-icon"><i class="fas fa-check-circle"></i></div>
+            <div><strong>Direct from Warehouse</strong><p class="sinhala-text">Warehouse direct price — middleman charges නෑ</p></div>
+          </li>
+          <li data-aos="fade-right" data-aos-delay="300">
+            <div class="feat-icon"><i class="fas fa-check-circle"></i></div>
+            <div><strong>Custom Orders Welcome</strong><p class="sinhala-text">ඔබේ size, color, design එකට order කරන්න</p></div>
+          </li>
+          <li data-aos="fade-right" data-aos-delay="400">
+            <div class="feat-icon"><i class="fas fa-check-circle"></i></div>
+            <div><strong>Fast Response</strong><p class="sinhala-text">Minutes ඇතුළත reply කරනවා</p></div>
+          </li>
+        </ul>
+      </div>
+      <div class="features-visual" data-aos="fade-left">
+        <div class="feat-card-grid">
+          <div class="feat-big-card">
+            <i class="fas fa-award"></i>
+            <h4>Premium Quality</h4>
+            <p class="sinhala-text">උසස් තත්ත්වය සහතිකය</p>
+          </div>
+          <div class="feat-small-card"><i class="fas fa-star"></i><span>1000+ Reviews</span></div>
+          <div class="feat-small-card"><i class="fas fa-truck"></i><span>Island-wide</span></div>
+          <div class="feat-small-card"><i class="fas fa-shield-alt"></i><span>Warranty</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner" data-aos="zoom-in">
+    <div class="cta-content">
+      <h2><span class="sinhala-text">දැන්ම</span> Order කරන්න!</h2>
+      <p class="sinhala-text">දිවයින පුරා ගෙදරටම delivery · Cash on delivery</p>
+      <div class="cta-btns">
+        <a href="https://wa.me/94781258146" target="_blank" class="btn-primary"><i class="fab fa-whatsapp"></i> WhatsApp: 078 125 8146</a>
+        <a href="tel:0710885233" class="btn-outline"><i class="fas fa-phone"></i> Call: 071 088 5233</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact" id="contact">
+    <div class="section-header" data-aos="fade-up">
+      <span class="section-tag">Get In Touch</span>
+      <h2>Contact <span class="highlight">Us</span></h2>
+      <p class="sinhala-text">අප හා සම්බන්ධ වන්න</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card" data-aos="fade-up" data-aos-delay="0">
+        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+        <h3>WhatsApp</h3>
+        <a href="https://wa.me/94781258146" target="_blank">078 125 8146</a>
+        <p class="sinhala-text">දැන්ම message කරන්න</p>
+      </div>
+      <div class="contact-card" data-aos="fade-up" data-aos-delay="150">
+        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+        <h3>Phone</h3>
+        <a href="tel:0710885233">071 088 5233</a>
+        <p class="sinhala-text">Call කරන්න</p>
+      </div>
+      <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+        <div class="contact-icon"><i class="fas fa-truck"></i></div>
+        <h3>Delivery</h3>
+        <p>Island-wide Sri Lanka</p>
+        <p class="sinhala-text">දිවයින පුරා</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="nav-logo"><span class="logo-sh">SH</span><span class="logo-text">Furniture</span></div>
+        <p class="sinhala-text">ඔබේ නිවසට සෑම furniture අවශ්‍යතාවක්ම</p>
+        <p>Premium Quality · Best Prices · Island-wide Delivery</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><i class="fab fa-whatsapp"></i> 078 125 8146</p>
+        <p><i class="fas fa-phone"></i> 071 088 5233</p>
+        <p><i class="fas fa-map-marker-alt"></i> Sri Lanka</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 SH Furniture. All rights reserved. | <span class="sinhala-text">සියලු හිමිකම් ඇවිරිණි</span></p>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/94781258146" target="_blank" class="whatsapp-float" id="whatsappFloat">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <!-- Back to Top -->
+  <button class="back-top" id="backTop"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Product Details | SH Furniture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Noto+Sans+Sinhala:wght@300;400;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="product.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-sh">SH</span>
+        <span class="logo-text">Furniture</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Back to Products</a>
+        <a href="tel:0710885233" class="nav-phone"><i class="fas fa-phone"></i> 071 088 5233</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Product Detail -->
+  <main class="product-page">
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb" id="breadcrumb">
+      <a href="index.html"><i class="fas fa-home"></i> Home</a>
+      <span>/</span>
+      <a href="index.html#products">Products</a>
+      <span>/</span>
+      <span id="breadcrumbName">Product</span>
+    </div>
+
+    <div class="product-detail-grid">
+
+      <!-- Left: Image Gallery -->
+      <div class="prod-gallery" id="prodGallery">
+        <div class="main-img-wrap">
+          <img id="mainImg" src="" alt="Product" />
+          <div class="img-zoom-hint"><i class="fas fa-search-plus"></i></div>
+        </div>
+        <div class="thumb-row" id="thumbRow"></div>
+      </div>
+
+      <!-- Right: Product Info -->
+      <div class="prod-detail-info">
+
+        <div class="prod-cat-tag" id="prodCatTag">Category</div>
+        <h1 class="prod-name" id="prodName">Product Name</h1>
+        <p class="prod-sub" id="prodSub">Product Description</p>
+
+        <!-- Rating -->
+        <div class="prod-rating">
+          <div class="stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <span>4.5 (128 reviews)</span>
+        </div>
+
+        <!-- Price Box -->
+        <div class="detail-price-box">
+          <div class="price-row">
+            <div>
+              <div class="detail-normal-price" id="detailNormalPrice">LKR 00,000</div>
+              <div class="detail-sale-price" id="detailSalePrice">LKR 00,000</div>
+            </div>
+            <div class="discount-badge" id="discountBadge">0% OFF</div>
+          </div>
+          <div class="savings-row" id="savingsRow">
+            <i class="fas fa-tag"></i> <span>You save LKR 0,000</span>
+          </div>
+        </div>
+
+        <!-- Product Specs -->
+        <div class="prod-specs" id="prodSpecs">
+          <h3><i class="fas fa-list-ul"></i> Product Details</h3>
+          <div class="specs-grid" id="specsGrid">
+            <!-- filled by JS -->
+          </div>
+        </div>
+
+        <!-- Availability & Delivery -->
+        <div class="prod-availability">
+          <div class="avail-item green">
+            <i class="fas fa-check-circle"></i>
+            <span>In Stock - Ready to Deliver</span>
+          </div>
+          <div class="avail-item">
+            <i class="fas fa-truck"></i>
+            <span class="sinhala-text">දිවයින පුරා ගෙදරටම delivery</span>
+          </div>
+          <div class="avail-item">
+            <i class="fas fa-money-bill-wave"></i>
+            <span class="sinhala-text">Cash on delivery · ලැබුණාට පස්සේ ගෙවන්න</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="prod-actions">
+          <a id="whatsappOrderBtn" href="#" target="_blank" class="action-btn wa-btn">
+            <i class="fab fa-whatsapp"></i>
+            <div><strong class="sinhala-text">WhatsApp කරන්න</strong><span>Instant Reply</span></div>
+          </a>
+          <a href="tel:0710885233" class="action-btn call-btn">
+            <i class="fas fa-phone"></i>
+            <div><strong>Call Now</strong><span>071 088 5233</span></div>
+          </a>
+        </div>
+
+        <!-- Share -->
+        <div class="prod-share">
+          <span>Share:</span>
+          <a id="shareWa" href="#" target="_blank" class="share-btn wa"><i class="fab fa-whatsapp"></i></a>
+          <button onclick="copyLink()" class="share-btn copy"><i class="fas fa-link"></i></button>
+          <span id="copiedMsg" style="font-size:0.75rem;color:#34c759;display:none;">Copied!</span>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Features Row -->
+    <div class="features-row">
+      <div class="fr-item">
+        <i class="fas fa-warehouse"></i>
+        <div><strong>Warehouse Direct</strong><p class="sinhala-text">Factory price — අඩුම මිලට</p></div>
+      </div>
+      <div class="fr-item">
+        <i class="fas fa-truck-fast"></i>
+        <div><strong>Island-wide Delivery</strong><p class="sinhala-text">දිවයින පුරා ගෙදරටම</p></div>
+      </div>
+      <div class="fr-item">
+        <i class="fas fa-money-bill-wave"></i>
+        <div><strong>Cash on Delivery</strong><p class="sinhala-text">ලැබුණාට පස්සේ ගෙවන්න</p></div>
+      </div>
+      <div class="fr-item">
+        <i class="fas fa-shield-alt"></i>
+        <div><strong>Quality Warranty</strong><p class="sinhala-text">Quality guarantee</p></div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="related-section">
+      <h2 class="related-title"><span class="sinhala-text">සමාන</span> Products</h2>
+      <div class="related-grid" id="relatedGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Contact Fixed Bar (mobile) -->
+  <div class="contact-bar">
+    <a id="contactBarWa" href="#" target="_blank" class="cbar-wa">
+      <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="tel:0710885233" class="cbar-call">
+      <i class="fas fa-phone"></i> Call
+    </a>
+  </div>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/94781258146" target="_blank" class="whatsapp-float" id="whatsappFloat">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <script src="product.js"></script>
+</body>
+</html>
